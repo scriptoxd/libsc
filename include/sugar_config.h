@@ -1,5 +1,5 @@
 // Blaz Bracko (ScriptoxD)
-// 16.12.2026
+// 21.12.2026
 
 // Configuration settings for LibSugarCube.
 // Set these definitions according to your preferences before compiling.

@@ -4,8 +4,8 @@ libdir=${exec_prefix}/lib
 includedir=${prefix}/include
 
 Name: libsc
-Description: Main shared library used by binaries of the SugarCube project.
+Description: Main shared library used by the SugarCube HiFi suite.
 Version: 2.1.0
-Requires: libcdio ncurses libpulse libpulse-simple
+Requires: libcdio ncursesw libpulse libpulse-simple
 Libs: -L${libdir} -lsc
 Cflags: -I${includedir}/sc

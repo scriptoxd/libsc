@@ -1,5 +1,5 @@
 // Blaz Bracko (ScriptoxD)
-// 16.12.2026
+// 21.12.2026
 
 ////////////
 // Libraries
@@ -13,7 +13,7 @@
 ///////////////////////////////
 
 /// @brief The version of the SugarCube shared library.
-#define SUGAR_SUGARCUBE_VERSION "2.1"
+#define SUGAR_SUGARCUBE_VERSION "2.1.0"
 
 ///////////////
 // API: Getters

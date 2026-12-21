@@ -29,7 +29,7 @@ OBJS := $(patsubst src/LIB_%.c,build/lib/%.o,$(SRCS))
 HDRS := $(wildcard include/*.h)
 
 # External dependencies
-DEPS := libcdio ncurses libpulse libpulse-simple
+DEPS := libcdio ncursesw libpulse libpulse-simple
 
 PKG_CFLAGS := $(shell $(PKG_CFG) --cflags $(DEPS))
 PKG_LIBS   := $(shell $(PKG_CFG) --libs $(DEPS))

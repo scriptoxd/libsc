@@ -1,0 +1,6 @@
+LIBSUGARCUBE_2.1.0 {
+    global:
+        sugar_*;
+    local:
+        *;
+};

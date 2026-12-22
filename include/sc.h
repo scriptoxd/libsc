@@ -1,12 +1,12 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
 
 /////////////////////
 // Public API Headers
 /////////////////////
 
-#ifndef SUGARCUBE_H
-#define SUGARCUBE_H
+#ifndef SUGAR_CUBE_API_H
+#define SUGAR_CUBE_API_H
 
 #include "sugar_types.h"
 #include "sugar_config.h"
@@ -16,4 +16,4 @@
 #include "sugar_curses.h"
 #include "sugar_cube.h"
 
-#endif /* SUGARCUBE_H */
+#endif /* SUGAR_CUBE_API_H */

@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_CDIO_H
+#define SUGAR_CDIO_H
 
 //////////////////////////////
 // Public compiler definitions
@@ -168,3 +171,5 @@ SugarS8 sugar_cdio_open_device(SugarCDIOContext *cdio_ctx);
 /// @param buffer_size Size of the buffer in bytes.
 /// @return 0 on success, -1 on failure.
 SugarS8 sugar_cdio_read_sector(SugarCDIOContext *cdio_ctx, SugarChar *buffer, SugarSize buffer_size);
+
+#endif /* SUGAR_CDIO_H */

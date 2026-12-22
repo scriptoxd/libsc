@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_TYPES_H
+#define SUGAR_TYPES_H
 
 ////////////
 // Libraries
@@ -65,3 +68,5 @@ typedef unsigned char SugarUChar;
 
 /// @brief Size type - This is different across platforms.
 typedef size_t SugarSize;
+
+#endif /* SUGAR_TYPES_H */

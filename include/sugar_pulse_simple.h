@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_PULSE_SIMPLE_H
+#define SUGAR_PULSE_SIMPLE_H
 
 //////////////////////////
 // Public type definitions
@@ -54,3 +57,5 @@ SugarS8 sugar_pulse_simple_write_buffer(SugarPulseSimpleContext *pulse_ctx, cons
 /////////
 
 // void sugar_pulse_simple_apply_volume_gain_s16(SugarPulseSimpleContext *pulse_ctx, void *buffer, SugarSize buffer_size);
+
+#endif /* SUGAR_PULSE_SIMPLE_H */

@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_CURSES_H
+#define SUGAR_CURSES_H
 
 ////////////
 // Libraries
@@ -136,6 +139,7 @@ void sugar_curses_draw_header_sccdio
 /// @param max_y The maximum height of the terminal window.
 /// @param cdio_tracks Pointer to the CDIO tracks structure.
 /// @param cdio_times Pointer to the CDIO times structure.
+
 /// @param cdio_cdtext Pointer to the CDIO CD-Text structure.
 /// @param longest_track_cdtext_length Pointer to the length of the longest track CD-Text.
 /// @param tracks_to_list_on_current_page Pointer to the number of tracks to list on the current page.
@@ -184,3 +188,5 @@ void sugar_curses_draw_footer_sccdio
 );
 
 /// SUGARCUBECDIO END ///
+
+#endif /* SUGAR_CURSES_H */

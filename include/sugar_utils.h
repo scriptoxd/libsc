@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_UTILS_H
+#define SUGAR_UTILS_H
 
 //////////////////////////////
 // Public compiler definitions
@@ -62,3 +65,5 @@ void sugar_utils_cut_scrolling_text_back(const SugarChar *input_buffer, SugarCha
 /// @param buffer Buffer to store the formatted string.
 /// @param buffer_size Size of the buffer.
 void sugar_utils_format_track_list_item_sccdio(SugarSize width, SugarU8 track, const SugarChar *track_length_mmss, const SugarChar *track_artist, const SugarChar *track_title, SugarChar *buffer, SugarSize buffer_size);
+
+#endif /* SUGAR_UTILS_H */

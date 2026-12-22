@@ -1,5 +1,8 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 22.12.2026
+
+#ifndef SUGAR_CONFIG_H
+#define SUGAR_CONFIG_H
 
 // Configuration settings for LibSugarCube.
 // Set these definitions according to your preferences before compiling.
@@ -13,3 +16,5 @@
 
 /// @brief The device path for CDIO operations.
 #define SUGAR_CONFIG_CDIO_DEVICE_PATH "/dev/cdrom"
+
+#endif /* SUGAR_CONFIG_H */

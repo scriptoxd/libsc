@@ -2,6 +2,8 @@
 
 Main shared library used by the SugarCube HiFi suite. You can view the binary repository [here](https://github.com/scriptoxd/binsc).
 
+NOTE: THIS IS A WORK IN PROGRESS! IT'S IN ACTIVE DEVELOPEMENT.
+
 
 ## Dependencies
 
@@ -45,3 +47,10 @@ To uninstall:
 ```bash
 make uninstall
 ```
+
+## Roadmap
+
+- Implement a ring buffer module.
+- Update the CDIO reading logic to read multiple sectors at a time.
+- Switch from PulseAudio Simple to the async PulseAudio API.
+- Update API based on needs of the binaries (sccdio, scshout, etc...).

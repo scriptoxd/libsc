@@ -1,6 +1,6 @@
 # libsc (libsugarcube)
 
-Main shared library used by the SugarCube Hi-Fi suite. You can view the binary repository [here](https://github.com/scriptoxd/binsc).
+Main shared library used by SugarCube (binsc) binaries. You can view the binsc repository [here](https://github.com/scriptoxd/binsc).
 
 **Note:** This is a work in progress and is under active development.
 

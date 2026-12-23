@@ -1,4 +1,4 @@
-LIBSUGARCUBE_2.1.0 {
+LIBSUGARCUBE_2 {
     global:
         sugar_*;
     local:

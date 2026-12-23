@@ -1,5 +1,5 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 23.12.2026
 
 ////////////
 // Libraries
@@ -14,13 +14,6 @@
 #include "sugar_curses.h"
 #include "sugar_utils.h"
 #include "sugar_config.h"
-
-///////////////////////////////
-// Private compiler definitions
-///////////////////////////////
-
-/// @brief The version of the curses library compiled in this build.
-#define SUGAR_CURSES_VERSION "6.6"
 
 //////////////////
 // Private helpers
@@ -177,7 +170,7 @@ SugarS8 sugar_curses_poll_input() {
 ///////////////
 
 const SugarChar* sugar_curses_get_version() {
-    return SUGAR_CURSES_VERSION;
+    return NCURSES_VERSION;
 }
 
 SugarCursesWindowSize sugar_curses_get_window_size() {

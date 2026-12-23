@@ -1,5 +1,5 @@
 // Blaz Bracko (ScriptoxD)
-// 21.12.2026
+// 23.12.2026
 
 ////////////
 // Libraries
@@ -15,13 +15,6 @@
 #include <cdio/mmc_hl_cmds.h>
 #include "sugar_types.h"
 #include "sugar_cdio.h"
-
-///////////////////////////////
-// Private compiler definitions
-///////////////////////////////
-
-/// @brief The version of the CDIO library compiled in this build.
-#define SUGAR_CDIO_VERSION "2.4.0"
 
 ///////////////////////////
 // Private type definitions
@@ -161,7 +154,7 @@ SugarS8 sugar_cdio_reset_context(SugarCDIOContext *cdio_ctx) {
 ///////////////
 
 const SugarChar* sugar_cdio_get_version() {
-    return SUGAR_CDIO_VERSION;
+    return CDIO_VERSION;
 }
 
 const SugarChar* sugar_cdio_get_device_path(SugarCDIOContext *cdio_ctx) {

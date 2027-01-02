@@ -1,0 +1,11 @@
+prefix=/usr/local
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: libsc
+Description: Main shared library used by the SugarCube HiFi suite.
+Version: 1.0.0
+Requires: libcdio ncursesw libpulse libpulse-simple
+Libs: -L${libdir} -lsc
+Cflags: -I${includedir}/sc

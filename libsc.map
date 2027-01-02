@@ -1,0 +1,6 @@
+LIBSUGARCUBE_1 {
+    global:
+        PUBLIC_sugar_main_start_*;
+    local:
+        *;
+};
